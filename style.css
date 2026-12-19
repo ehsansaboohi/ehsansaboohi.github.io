@@ -265,7 +265,39 @@ body.lang-fa .section-title { font-family: var(--font-fa); font-weight: 900; tex
 .grid-books .card::before { display: none; }
 .grid-books .card:hover { border-color: var(--red); transition: border-color .2s; }
 .grid-books .card h3 { font-size: 1rem; }
-.grid-books .card h3::before { content: '■ '; color: var(--red); font-size: .6rem; vertical-align: 2px; }
+.grid-books .card .cover { border-color: transparent; }
+
+/* stat band — Muso.ai credits */
+.stat-band {
+  margin-top: 2.6rem;
+  border-top: 1.5px solid var(--ink);
+  border-bottom: 1.5px solid var(--ink);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+}
+.stat {
+  padding: 1.1rem 1rem .9rem;
+  text-align: center;
+  text-decoration: none;
+  border-left: 1px solid var(--line);
+  transition: background .2s;
+}
+.stat:last-child { border-left: 0; }
+a.stat:hover { background: var(--red); }
+a.stat:hover .stat-num, a.stat:hover .stat-label { color: var(--paper); }
+.stat-num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 2.2rem; line-height: 1;
+  color: var(--red);
+}
+.stat-label {
+  display: block; margin-top: .35rem;
+  font-size: .74rem; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--ink-dim);
+}
+body.lang-fa .stat-label { text-transform: none; letter-spacing: 0; font-size: .82rem; }
+body.lang-fa .stat { font-family: var(--font-fa); }
 
 /* biography & CV */
 .bio-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; }
@@ -302,6 +334,26 @@ body.lang-fa .nik-list ul { margin: .3rem .9rem 0 0; }
 .w-title { font-weight: 700; font-size: 1rem; }
 .work-row:hover .w-title { color: var(--red); }
 .w-desc { color: var(--ink-dim); font-size: .88rem; }
+
+/* videos */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.6rem 1.3rem;
+}
+.video-item { border-top: 1.5px solid var(--line); padding-top: .6rem; }
+.video-link { text-decoration: none; }
+.video-title {
+  display: block; font-weight: 700; font-size: .95rem;
+  color: var(--ink); margin-bottom: .5rem;
+  transition: color .15s;
+}
+.video-link:hover .video-title { color: var(--red); }
+.video-frame {
+  position: relative; width: 100%; aspect-ratio: 16 / 9;
+  background: var(--paper-deep); border: 1px solid var(--line);
+}
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
 /* links — ink chips */
 .links { display: flex; flex-wrap: wrap; gap: .7rem; }
