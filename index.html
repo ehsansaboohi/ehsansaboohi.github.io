@@ -5,6 +5,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ehsan Saboohi — Composer & Music Theorist | احسان صبوحی</title>
 <meta name="description" content="Ehsan Saboohi (b. 1981, Tehran) — composer, music theorist, A&amp;R and recording engineer. Founder of Post-Orientalism Music and developer of the QuarkTonal Composition System (600-TET). 168 releases, 1,599 tracks, 136 written works, six playlists.">
+<meta name="theme-color" content="#f2ede2">
+<link rel="canonical" href="https://ehsansaboohi.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c4161c'/%3E%3Ctext x='16' y='23' font-family='Arial Black,Arial,sans-serif' font-size='18' font-weight='900' text-anchor='middle' fill='%23131110'%3ES%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ehsan Saboohi">
+<meta property="og:title" content="Ehsan Saboohi — Composer &amp; Music Theorist | احسان صبوحی">
+<meta property="og:description" content="Ehsan Saboohi (b. 1981, Tehran) — composer, music theorist, A&amp;R and recording engineer. Founder of Post-Orientalism Music and developer of the QuarkTonal Composition System (600-TET). 168 releases, 1,599 tracks, 136 written works, six playlists.">
+<meta property="og:url" content="https://ehsansaboohi.github.io/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ehsan Saboohi — Composer &amp; Music Theorist | احسان صبوحی">
+<meta name="twitter:description" content="Ehsan Saboohi (b. 1981, Tehran) — composer, music theorist, A&amp;R and recording engineer. Founder of Post-Orientalism Music and developer of the QuarkTonal Composition System (600-TET). 168 releases, 1,599 tracks, 136 written works, six playlists.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ehsan Saboohi",
+  "alternateName": "احسان صبوحی",
+  "url": "https://ehsansaboohi.github.io/",
+  "jobTitle": ["Composer", "Music Theorist", "A&R", "Recording Engineer"],
+  "birthDate": "1981",
+  "birthPlace": {"@type": "Place", "name": "Tehran"},
+  "homeLocation": {"@type": "Place", "name": "Washington, D.C."},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Art, Tehran"},
+  "description": "Composer and music theorist, founder of Post-Orientalism Music and developer of the QuarkTonal Composition System (600-TET).",
+  "sameAs": [
+    "https://orcid.org/0009-0000-5958-7449",
+    "https://www.wikidata.org/wiki/Q139986490",
+    "https://ehsansaboohi.bandcamp.com/",
+    "https://open.spotify.com/artist/6XYB0Z8WObKB67gHidQFFT",
+    "https://music.apple.com/us/artist/ehsan-saboohi/586956867",
+    "https://tidal.com/artist/8261800",
+    "https://www.youtube.com/@ehsansaboohi",
+    "https://soundcloud.com/saboohi",
+    "https://profile.hcommons.org/members/ehsan_saboohi/",
+    "https://art-ir.academia.edu/ESaboohi",
+    "https://imslp.org/wiki/Category:Saboohi,_Ehsan",
+    "https://philarchive.org/rec/SABPMC",
+    "https://www.discogs.com/artist/4710254-Ehsan-Saboohi"
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Vazirmatn:wght@300;400;600;800;900&display=swap" rel="stylesheet">
@@ -495,18 +538,56 @@ body.lang-fa .note{border-left:0;border-right:3px solid var(--red);padding:0 .8r
 .embedbox{border:1px solid var(--line);padding:.6rem;background:var(--paper-deep)}
 .embedbox iframe{width:100%;border:0;display:block}
 @media (max-width:700px){.bib-row{grid-template-columns:1fr;gap:.2rem}.plrow{grid-template-columns:auto 1fr;}}
+
+/* ===== mobile-first fixes ===== */
+html{scroll-padding-top:4.5rem}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.skip{position:absolute;left:.5rem;top:-4rem;z-index:100;background:var(--ink);color:var(--paper);padding:.6rem 1rem;text-decoration:none;font-weight:700}
+.skip:focus{top:.5rem}
+.band h1{font:inherit;margin:0}
+.nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:.8rem;background:var(--paper)}
+.nav-links{flex:1;min-width:0}
+.lang-btn{flex:none}
+#somD summary{list-style:none;cursor:pointer}
+#somD summary::-webkit-details-marker{display:none}
+.loadmore{display:block;margin:1.6rem auto 0;background:transparent;border:1.5px solid var(--red);color:var(--red);font-family:inherit;font-size:.85rem;font-weight:700;letter-spacing:.08em;padding:.6rem 1.6rem;cursor:pointer;transition:.18s}
+.loadmore:hover{background:var(--red);color:var(--paper)}
+.loadmore[hidden]{display:none}
+body.lang-fa .loadmore{font-family:var(--font-fa);letter-spacing:0}
+@media (min-width:861px){#somD summary{pointer-events:none}}
+@media (max-width:860px){
+  .nav-links{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;gap:.3rem 1.2rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links li{flex:none}
+  #somD summary{display:flex;justify-content:space-between;align-items:baseline}
+  #somD summary::after{content:"+";font-size:1.1rem}
+  #somD[open] summary::after{content:"\2212"}
+  .chipset{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:.2rem}
+  .chipset::-webkit-scrollbar{display:none}
+  .chip{flex:none;white-space:nowrap}
+}
+@media (pointer:coarse),(max-width:860px){
+  button{touch-action:manipulation}
+  .nav-links a{display:inline-block;padding:.6rem .1rem}
+  .lang-btn{min-height:44px;min-width:44px}
+  .chip,.play,.more,.loadmore{min-height:44px}
+  .bib-links a{display:inline-block;padding:.7rem 0}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#main"><span class="en-text">Skip to content</span><span class="fa-text">رفتن به محتوا</span></a>
 
 <header class="masthead" id="home">
   <div class="band">
-    <a class="band-title" href="#home"><span class="en-text">EHSAN&nbsp;SABOOHI</span><span class="fa-text">احسان&nbsp;صبوحی</span></a>
+    <h1><a class="band-title" href="#home"><span class="en-text">EHSAN&nbsp;SABOOHI</span><span class="fa-text">احسان&nbsp;صبوحی</span></a></h1>
   </div>
   <div class="mast-meta">
     <span class="en-text">Composer · Music Theorist · A&amp;R · Recording Engineer</span>
     <span class="fa-text">آهنگساز · نظریه‌پرداز موسیقی · آ&amp;آر · صدابردار</span>
   </div>
+</header>
+
   <nav class="nav" aria-label="Main">
     <ul class="nav-links">
       <li><a href="#biography"><span class="en-text">Biography</span><span class="fa-text">بیوگرافی</span></a></li>
@@ -516,16 +597,16 @@ body.lang-fa .note{border-left:0;border-right:3px solid var(--red);padding:0 .8r
       <li><a href="#plays"><span class="en-text">Plays</span><span class="fa-text">نمایش‌نامه‌ها</span></a></li>
       <li><a href="#credits"><span class="en-text">Credits</span><span class="fa-text">اعتبارها</span></a></li>
       <li><a href="#listen"><span class="en-text">Listen</span><span class="fa-text">شنیدن</span></a></li>
-      <li><button id="langToggle" class="lang-btn" aria-label="Switch language">فا</button></li>
     </ul>
+    <button id="langToggle" class="lang-btn" aria-label="Switch language">فا</button>
   </nav>
-</header>
 
+<main id="main">
 <section class="front">
   <div class="front-rule" aria-hidden="true"></div>
   <div class="front-grid">
     <div class="front-left">
-      <p class="kicker"><span class="en-text">Sommaire — Table of Contents</span><span class="fa-text">فهرست</span></p>
+      <details id="somD" open><summary class="kicker"><span class="en-text">Sommaire — Table of Contents</span><span class="fa-text">فهرست</span></summary>
       <ol class="sommaire">
         <li><a href="#biography"><span class="en-text">Biography</span><span class="fa-text">بیوگرافی</span></a><span class="leaders" aria-hidden="true"></span><span class="no"><span class="en-text">01</span><span class="fa-text">۰۱</span></span></li>
         <li><a href="#albums"><span class="en-text">Discography — 168 releases, PO.001–PO.170</span><span class="fa-text">دیسکوگرافی — ۱۶۸ انتشار، PO.001–PO.170</span></a><span class="leaders" aria-hidden="true"></span><span class="no"><span class="en-text">02</span><span class="fa-text">۰۲</span></span></li>
@@ -534,7 +615,7 @@ body.lang-fa .note{border-left:0;border-right:3px solid var(--red);padding:0 .8r
         <li><a href="#plays"><span class="en-text">Plays</span><span class="fa-text">نمایش‌نامه‌ها</span></a><span class="leaders" aria-hidden="true"></span><span class="no"><span class="en-text">05</span><span class="fa-text">۰۵</span></span></li>
         <li><a href="#credits"><span class="en-text">Professional credits</span><span class="fa-text">اعتبارهای حرفه‌ای</span></a><span class="leaders" aria-hidden="true"></span><span class="no"><span class="en-text">06</span><span class="fa-text">۰۶</span></span></li>
         <li><a href="#listen"><span class="en-text">Listen &amp; archives</span><span class="fa-text">شنیدن و آرشیوها</span></a><span class="leaders" aria-hidden="true"></span><span class="no"><span class="en-text">07</span><span class="fa-text">۰۷</span></span></li>
-      </ol>
+      </ol></details>
       <p class="orcid" dir="ltr">ORCID: <a href="https://orcid.org/0009-0000-5958-7449" target="_blank" rel="noopener">0009-0000-5958-7449</a></p>
     </div>
     <div class="front-right">
@@ -586,6 +667,7 @@ body.lang-fa .note{border-left:0;border-right:3px solid var(--red);padding:0 .8r
   </div>
   <div class="chipset" id="chips"></div>
   <div class="grid" id="grid"></div>
+  <button type="button" class="loadmore" id="moreGrid" hidden></button>
 </section>
 
 <section id="playlists" class="section">
@@ -607,6 +689,7 @@ body.lang-fa .note{border-left:0;border-right:3px solid var(--red);padding:0 .8r
     <span class="count"><b id="shownb">136</b> <span class="en-text">records</span><span class="fa-text">رکورد</span></span>
   </div>
   <div id="biblist" class="works-list"></div>
+  <button type="button" class="loadmore" id="moreBib" hidden></button>
 </section>
 
 <section id="plays" class="section">
@@ -627,6 +710,7 @@ body.lang-fa .note{border-left:0;border-right:3px solid var(--red);padding:0 .8r
   <div class="rolebar" id="rolebar"></div>
   <h3 class="series-title"><span class="en-text">Collaborators in the catalogue</span><span class="fa-text">همکاران در کاتالوگ</span></h3>
   <div id="people"></div>
+  <button type="button" class="loadmore" id="morePeople" hidden></button>
 </section>
 
 <section id="listen" class="section">
@@ -668,6 +752,8 @@ body.lang-fa .note{border-left:0;border-right:3px solid var(--red);padding:0 .8r
   </div>
 </section>
 
+</main>
+
 <footer class="site-footer">
   <p><span class="en-text">Published by Post-Orientalism Music · Washington, D.C.</span><span class="fa-text">انتشار موسیقی پست‌اورینتالیسم · واشینگتن دی‌سی</span></p>
   <p>© <span id="year"></span> — <span class="en-text">Ehsan Saboohi</span><span class="fa-text">احسان صبوحی</span></p>
@@ -679,12 +765,13 @@ let LANG = 'en';
 const T = {
   en:{play:'Play 30s',stop:'Close player',tracks:'Tracklist',hide:'Hide',more:'Credits',less:'Close',
       by:'by',rel:'release',recs:'records',p1:'Extremely valuable',p2:'Very important',p3:'Important',p4:'Standard',
-      open:'Open playlist',videos:'videos',credit:'credit lines',noresult:'Nothing matches that search.'},
+      open:'Open playlist',videos:'videos',credit:'credit lines',noresult:'Nothing matches that search.',loadmore:'Show more',showall:'Show all',showfewer:'Show fewer'},
   fa:{play:'پخش ۳۰ ثانیه',stop:'بستن پخش‌کننده',tracks:'فهرست ترک‌ها',hide:'بستن',more:'اعتبارها',less:'بستن',
       by:'از',rel:'انتشار',recs:'رکورد',p1:'خیلی خیلی با ارزش',p2:'خیلی مهم',p3:'مهم',p4:'معمولی',
-      open:'باز کردن پلی‌لیست',videos:'ویدیو',credit:'خط اعتبار',noresult:'چیزی با این جستجو پیدا نشد.'}
+      open:'باز کردن پلی‌لیست',videos:'ویدیو',credit:'خط اعتبار',noresult:'چیزی با این جستجو پیدا نشد.',loadmore:'نمایش بیشتر',showall:'نمایش همه',showfewer:'نمایش کمتر'}
 };
 const t = k => T[LANG][k] || '';
+const moreLabel = (m, open) => open ? '− '+t('less') : `+ ${t('tracks')} (${m.dataset.tn}) ${t('more')} (${m.dataset.cn})`;
 const esc = s => (s||'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 /* ---------- discography ---------- */
@@ -700,18 +787,32 @@ function cardHTML(r){
     <p class="credit"><span class="yr">${esc(r.d)}</span><br>${esc(r.a)}</p>
     <button class="play" data-bc="${esc(r.bcid||'')}">▶ <span>${t('play')}</span></button>
     <div class="slot"></div>
-    <button class="more" data-more="${esc(r.no.replace('.',''))}">+ ${t('tracks')} (${r.tr.length}) ${t('more')} (${r.cr.length})</button>
+    <button class="more" data-more="${esc(r.no.replace('.',''))}" data-tn="${r.tr.length}" data-cn="${r.cr.length}">+ ${t('tracks')} (${r.tr.length}) ${t('more')} (${r.cr.length})</button>
     <ul class="tracks" id="tr-${r.no.replace('.','')}">
       ${r.tr.map((x,i)=>`<li>${i+1}. ${esc(x)}</li>`).join('')}
       ${r.cr.map(c=>`<li style="color:var(--red)">· ${esc(c)}</li>`).join('')}
     </ul>
   </article>`;
 }
+const GSTEP = 24; let GLIM = GSTEP, GCUR = D.releases;
+const moreGrid = document.getElementById('moreGrid');
+function gridMoreBtn(){
+  const left = GCUR.length - grid.querySelectorAll('.card').length;
+  moreGrid.hidden = left <= 0;
+  moreGrid.textContent = `${t('loadmore')} (${left})`;
+}
 function renderGrid(list){
-  grid.innerHTML = list.length ? list.map(cardHTML).join('')
+  GCUR = list;
+  grid.innerHTML = list.length ? list.slice(0, GLIM).map(cardHTML).join('')
     : `<p class="series-summary">${t('noresult')}</p>`;
   document.getElementById('shown').textContent = list.length;
+  gridMoreBtn();
 }
+moreGrid.addEventListener('click', ()=>{
+  const n = grid.querySelectorAll('.card').length;
+  grid.insertAdjacentHTML('beforeend', GCUR.slice(n, n+GSTEP).map(cardHTML).join(''));
+  gridMoreBtn();
+});
 /* filters */
 const pri = {'extremely_valuable':0,'very_important':1,'important':2,'standard':3};
 const artists = {};
@@ -727,7 +828,8 @@ chips.addEventListener('click', e=>{
   chON = b.dataset.a || null; apply();
 });
 const q = document.getElementById('q');
-function apply(){
+function apply(all){
+  GLIM = all ? Infinity : GSTEP;
   const s=(q.value||'').toLowerCase().trim();
   const out = D.releases.filter(r=>{
     const okA = !chON || r.a.indexOf(chON)>-1;
@@ -736,7 +838,7 @@ function apply(){
   });
   renderGrid(out);
 }
-q.addEventListener('input', apply);
+q.addEventListener('input', ()=>apply());
 /* click: player + expand */
 document.addEventListener('click', e=>{
   const pl = e.target.closest('[data-yt]');
@@ -761,11 +863,25 @@ document.addEventListener('click', e=>{
   if(m){
     const ul=document.getElementById('tr-'+m.dataset.more);
     ul.classList.toggle('open');
-    m.textContent = ul.classList.contains('open') ? '− '+t('less') : '+ '+t('tracks')+' + '+t('more');
+    m.textContent = moreLabel(m, ul.classList.contains('open'));
     return;
   }
 });
 renderGrid(D.releases);
+function revealRel(id){
+  if(document.getElementById(id)) return true;
+  q.value=''; chON=null;
+  chips.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on', !c.dataset.a));
+  apply(true);
+  return !!document.getElementById(id);
+}
+document.addEventListener('click', e=>{
+  const a = e.target.closest('a[href^="#rel-"]'); if(!a) return;
+  const id = a.getAttribute('href').slice(1);
+  if(document.getElementById(id)) return;
+  e.preventDefault();
+  if(revealRel(id)) document.getElementById(id).scrollIntoView();
+});
 
 /* ---------- playlists ---------- */
 const PL = document.getElementById('plists');
@@ -795,16 +911,27 @@ function bibHTML(b){
       <div class="bib-links">${links}</div>
     </div></div>`;
 }
+const BSTEP = 30; let BLIM = BSTEP, BCUR = D.bib;
+const moreBib = document.getElementById('moreBib');
+function bibMoreBtn(){
+  const left = BCUR.length - biblist.querySelectorAll('.bib-row').length;
+  moreBib.hidden = left <= 0;
+  moreBib.textContent = `${t('loadmore')} (${left})`;
+}
 function renderBib(){
-  biblist.innerHTML = D.bib.map(bibHTML).join('');
-  document.getElementById('shownb').textContent = D.bib.length;
+  const s = document.getElementById('qb').value.toLowerCase().trim();
+  BCUR = D.bib.filter(b=>!s||(b.id+' '+b.t+' '+b.a+' '+b.s).toLowerCase().indexOf(s)>-1);
+  biblist.innerHTML = BCUR.length ? BCUR.slice(0, BLIM).map(bibHTML).join('') : `<p class="series-summary">${t('noresult')}</p>`;
+  document.getElementById('shownb').textContent = BCUR.length;
+  bibMoreBtn();
 }
 renderBib();
-document.getElementById('qb').addEventListener('input', e=>{
-  const s=e.target.value.toLowerCase().trim();
-  const out=D.bib.filter(b=>!s||(b.id+' '+b.t+' '+b.a+' '+b.s).toLowerCase().indexOf(s)>-1);
-  biblist.innerHTML = out.length? out.map(bibHTML).join('') : `<p class="series-summary">${t('noresult')}</p>`;
-  document.getElementById('shownb').textContent = out.length;
+document.getElementById('qb').addEventListener('input', ()=>{ BLIM = BSTEP; renderBib(); });
+moreBib.addEventListener('click', ()=>{
+  const n = biblist.querySelectorAll('.bib-row').length;
+  BLIM = n + BSTEP;
+  biblist.insertAdjacentHTML('beforeend', BCUR.slice(n, n+BSTEP).map(bibHTML).join(''));
+  bibMoreBtn();
 });
 
 /* ---------- plays ---------- */
@@ -815,26 +942,57 @@ document.getElementById('playlist2').innerHTML = D.plays.map(p=>`<div class="wor
 
 /* ---------- credits ---------- */
 document.getElementById('rolebar').innerHTML = D.roles.map(([n,c])=>`<span>${esc(n)}<b>${c}</b></span>`).join('');
-document.getElementById('people').innerHTML = D.people.map(p=>`<div class="person">
+const PSTEP = 10; let PALL = false;
+const morePeople = document.getElementById('morePeople');
+function renderPeople(){
+  document.getElementById('people').innerHTML = (PALL ? D.people : D.people.slice(0, PSTEP)).map(p=>`<div class="person">
   <div><b>${esc(p.n)}</b> <i>${esc(p.r.map(x=>x[0]).join(' · '))}</i></div><span class="num">${p.c}</span></div>`).join('');
+  morePeople.hidden = D.people.length <= PSTEP;
+  morePeople.textContent = PALL ? t('showfewer') : `${t('showall')} (${D.people.length})`;
+}
+morePeople.addEventListener('click', ()=>{ PALL = !PALL; renderPeople(); });
+renderPeople();
 
 /* ---------- listen / audit ---------- */
 document.getElementById('spembed').src='https://open.spotify.com/embed/artist/6XYB0Z8WObKB67gHidQFFT?utm_source=generator';
 
 /* ---------- language ---------- */
+function relabel(){
+  grid.querySelectorAll('.card').forEach(c=>{
+    c.querySelector('.play span').textContent = c.querySelector('.slot iframe') ? t('stop') : t('play');
+    const m = c.querySelector('.more');
+    m.textContent = moreLabel(m, c.querySelector('.tracks').classList.contains('open'));
+  });
+  const nr = grid.querySelector(':scope > .series-summary'); if(nr) nr.textContent = t('noresult');
+  gridMoreBtn();
+  PL.querySelectorAll('.plrow').forEach((row,i)=>{
+    const p = D.playlists[i], box = document.getElementById('plf-'+i);
+    row.querySelector('.play span').textContent = box.innerHTML ? t('stop') : t('play');
+    row.querySelector('.plprio').innerHTML = `${p.v.length} ${t('videos')} &#183; <a href="${esc(p.url)}" target="_blank" rel="noopener" style="color:var(--red)">${t('open')} &#8599;</a>`;
+  });
+}
 const html=document.documentElement, btn=document.getElementById('langToggle');
 function setLang(l){
   LANG=l;
   html.setAttribute('lang',l); html.setAttribute('dir', l==='fa'?'rtl':'ltr');
   document.body.classList.toggle('lang-fa', l==='fa');
   btn.textContent = l==='fa' ? 'EN' : 'فا';
-  renderGrid(D.releases); renderBib();
-  document.querySelectorAll('.play span').forEach(s=>s.textContent=t('play'));
+  relabel(); renderBib(); renderPeople();
+  document.querySelector('meta[name="theme-color"]').setAttribute('content', l==='fa' ? '#2b211a' : '#f2ede2');
   try{localStorage.setItem('siteLang',l);}catch(e){}
 }
 btn.addEventListener('click', ()=>setLang(LANG==='fa'?'en':'fa'));
 try{ if(localStorage.getItem('siteLang')==='fa') setLang('fa'); }catch(e){}
 document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ---------- contents list: collapsed on small screens ---------- */
+const somD = document.getElementById('somD'), somMQ = window.matchMedia('(max-width:860px)');
+const syncSom = () => { somD.open = !somMQ.matches; };
+syncSom();
+if(somMQ.addEventListener) somMQ.addEventListener('change', syncSom);
+
+/* ---------- deep link to a release that is not rendered yet ---------- */
+if(location.hash.indexOf('#rel-')===0 && revealRel(location.hash.slice(1))) document.getElementById(location.hash.slice(1)).scrollIntoView();
 </script>
 </body>
 </html>
