@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ehsansaboohi.github.io/sitemap.xml
