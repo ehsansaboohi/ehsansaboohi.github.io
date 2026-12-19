@@ -14,14 +14,7 @@
   --font-en: 'Source Sans 3', 'Source Sans Pro', 'Segoe UI', sans-serif;
   --font-fa: 'Vazirmatn', 'Tahoma', sans-serif;
 }
-body.lang-fa {
-  --bg: #3a322d;              /* dark warm brown from the portrait */
-  --bg-soft: #463d36;
-  --accent: #e9e4dd;          /* white accent on brown */
-  --text: #e9e4dd;
-  --text-dim: #b8afa4;
-  --line: rgba(233,228,221,0.18);
-}
+
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -33,7 +26,7 @@ body {
   -webkit-font-smoothing: antialiased;
   transition: background 0.3s, color 0.3s;
 }
-body.lang-fa { font-family: var(--font-fa); line-height: 1.9; }
+
 
 /* ---------- Bilingual visibility (EN default) ---------- */
 .fa-text { display: none !important; }
